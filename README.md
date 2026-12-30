@@ -121,7 +121,7 @@ If you have [Node.js](https://nodejs.org) 18 or newer, run `node --test` in the 
 
 ## License
 
-MIT. Use it, change it, share it, even sell it if you want to. All I ask is that you keep my name and the license notice with it. The full text is in `LICENSE`.
+MIT © 2026 Arush Giri The full text is in `LICENSE`.
 
 ## Contact
 
